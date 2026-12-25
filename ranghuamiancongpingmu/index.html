@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3d视频短片高清出屏_立体出屏效果制作_高清3D短片播放</title>
+<meta name="description" content="澄界影工专注3d视频短片高清出屏制作，提供立体出屏效果设计、高清渲染与多端播放方案，裸眼与VR兼容，助力品牌短片出屏视觉升级。">
+<meta name="keywords" content="3d视频短片高清出屏,立体出屏效果,高清3D短片,出屏视频制作,3D视觉短片">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.chengjie-studio.example/">
+<meta property="og:title" content="3d视频短片高清出屏_立体出屏效果制作_高清3D短片播放">
+<meta property="og:description" content="澄界影工3d视频短片高清出屏制作团队，专注立体出屏效果设计与高清渲染，支持裸眼3D与VR多端播放。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "澄界影工",
+  "alternateName": "澄界影工 3d视频短片高清出屏",
+  "url": "https://www.chengjie-studio.example/",
+  "description": "澄界影工是专注3d视频短片高清出屏制作的工作室，提供立体出屏效果设计、高清渲染与多端播放交付。",
+  "foundingDate": "2016",
+  "areaServed": "中国大陆",
+  "email": "hello@chengjie-studio.example",
+  "telephone": "+86-21-5550-0826",
+  "sameAs": [
+    "https://www.behance.net/chengjie-studio",
+    "https://space.bilibili.com/chengjie-studio"
+  ],
+  "knowsAbout": [
+    "3d视频短片高清出屏",
+    "立体出屏效果",
+    "高清3D短片渲染",
+    "视差分层",
+    "宽银幕出屏构图"
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f6f7a;
+    --brand-deep:#0e3b42;
+    --brand-light:#3fa2ae;
+    --accent:#e8a33d;
+    --ink:#16242b;
+    --ink-soft:#4b606a;
+    --line:#d6e2e5;
+    --paper:#f4f8f9;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(14,59,66,.10);
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  p{margin:0 0 1em}
+  .wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem;top:1rem}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,248,249,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:9px;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--brand-light) 60%,var(--accent));
+    box-shadow:inset 0 0 0 2px rgba(255,255,255,.4);
+  }
+  .logo span.sub{font-size:.7rem;font-weight:600;color:var(--ink-soft);display:block;letter-spacing:.06em}
+  .nav-toggle{
+    display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+    padding:.45rem .7rem;font-size:.9rem;color:var(--brand-deep);cursor:pointer;
+  }
+  nav.main-nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0}
+  nav.main-nav a{
+    display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+    transition:background .2s,color .2s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand);color:#fff;outline:none}
+  nav.main-nav a.active{background:rgba(31,111,122,.12);color:var(--brand-deep);font-weight:600}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(circle at 82% 18%,rgba(232,163,61,.35),transparent 45%),
+      linear-gradient(150deg,#0e3b42 0%,#1f6f7a 58%,#2b8794 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+    background:radial-gradient(ellipse at center,rgba(255,255,255,.16),transparent 65%);
+    pointer-events:none;
+  }
+  .hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4rem 0 4.5rem;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1{font-size:clamp(1.75rem,4.1vw,3rem);margin-bottom:.7rem}
+  .hero h1 .hl{color:#ffd591}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:rgba(255,255,255,.88);max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+    padding:.72rem 1.5rem;font-size:.98rem;font-weight:600;cursor:pointer;
+    border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--accent);color:#3a2503;box-shadow:0 8px 20px rgba(232,163,61,.35)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,163,61,.45)}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+  .btn:focus-visible{outline:2px solid #ffd591;outline-offset:3px}
+  .hero-metrics{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+  .hero-metrics div strong{display:block;font-size:1.5rem;color:#ffd591}
+  .hero-metrics div span{font-size:.82rem;color:rgba(255,255,255,.75)}
+  .hero-visual{
+    position:relative;border-radius:20px;overflow:hidden;
+    box-shadow:0 26px 60px rgba(0,0,0,.34);
+    border:1px solid rgba(255,255,255,.25);
+  }
+  .hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-visual figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:.9rem 1.1rem;
+    background:linear-gradient(to top,rgba(8,32,36,.9),rgba(8,32,36,0));
+    font-size:.84rem;color:#dff3f6;
+  }
+  .depth-chip{
+    position:absolute;top:.9rem;left:.9rem;background:rgba(8,32,36,.72);
+    color:#ffd591;font-size:.76rem;padding:.28rem .7rem;border-radius:999px;border:1px solid rgba(255,213,145,.4)
+  }
+
+  /* sections */
+  section{padding:3.6rem 0}
+  .sec-head{max-width:46em;margin-bottom:2rem}
+  .sec-head .kicker{color:var(--brand);font-weight:700;font-size:.84rem;letter-spacing:.14em;text-transform:uppercase}
+  .sec-head h2{font-size:clamp(1.35rem,2.6vw,2rem);color:var(--brand-deep);margin-top:.35rem}
+  .sec-head p{color:var(--ink-soft)}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:0 2px 10px rgba(14,59,66,.05);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+  .card h3{font-size:1.08rem;color:var(--brand-deep)}
+  .card p{font-size:.94rem;color:var(--ink-soft);margin-bottom:0}
+  .icon-badge{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,rgba(31,111,122,.14),rgba(63,162,174,.24));
+    color:var(--brand);font-weight:800;font-size:1rem;margin-bottom:.85rem;
+  }
+
+  /* filterable portfolio */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.4rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px}
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .work{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    box-shadow:0 2px 10px rgba(14,59,66,.05);transition:transform .22s,box-shadow .22s;
+    display:flex;flex-direction:column;
+  }
+  .work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .work figure{margin:0;position:relative;overflow:hidden}
+  .work img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+  .work:hover img{transform:scale(1.06)}
+  .work .tag{
+    position:absolute;left:.7rem;top:.7rem;background:rgba(14,59,66,.82);color:#e8f6f8;
+    font-size:.74rem;padding:.2rem .6rem;border-radius:999px;
+  }
+  .work-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+  .work-body h3{font-size:1rem;margin:0;color:var(--brand-deep)}
+  .work-body p{font-size:.88rem;color:var(--ink-soft);margin:0}
+  .work-meta{display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--ink-soft)}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;
+    font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:.2s;color:var(--ink-soft);
+  }
+  .like-btn:hover{border-color:var(--accent);color:#8a5a08}
+  .like-btn.liked{background:#fdf1dc;border-color:var(--accent);color:#8a5a08;font-weight:700}
+  .like-btn .heart{font-size:.9rem}
+  .empty-tip{display:none;color:var(--ink-soft);font-size:.95rem;padding:.6rem 0}
+
+  /* process */
+  .steps{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+  .steps li{
+    position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.2rem 1.1rem 3.4rem;font-size:.95rem;color:var(--ink-soft);
+  }
+  .steps li::before{
+    counter-increment:step;content:counter(step);
+    position:absolute;left:1rem;top:1.05rem;width:1.8rem;height:1.8rem;border-radius:50%;
+    background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem;
+  }
+  .steps li strong{display:block;color:var(--brand-deep);font-size:1rem;margin-bottom:.2rem}
+
+  /* facts / table */
+  .table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+  table{border-collapse:collapse;width:100%;min-width:520px;font-size:.93rem}
+  th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+  th{background:rgba(31,111,122,.08);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+  tbody tr:hover{background:rgba(63,162,174,.06)}
+  tbody tr:last-child td{border-bottom:none}
+
+  /* faq */
+  .faq-list{display:grid;gap:.8rem}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.2rem .2rem;
+    transition:box-shadow .2s,border-color .2s;
+  }
+  details[open]{border-color:var(--brand-light);box-shadow:var(--shadow)}
+  summary{
+    cursor:pointer;padding:.85rem 1.1rem;font-weight:600;color:var(--brand-deep);font-size:.98rem;
+    list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.25rem;color:var(--brand);transition:transform .2s;line-height:1}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{padding:0 1.1rem 1rem;margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+  /* cta band */
+  .cta-band{
+    background:linear-gradient(120deg,#0e3b42,#1f6f7a);color:#fff;border-radius:22px;
+    padding:2.4rem;display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+    box-shadow:var(--shadow);
+  }
+  .cta-band h2{color:#fff;font-size:clamp(1.25rem,2.4vw,1.75rem)}
+  .cta-band p{color:rgba(255,255,255,.85);margin:0}
+  .cta-band .btn-primary{justify-content:center}
+
+  /* footer */
+  .site-footer{background:#0b2a30;color:#c7dde1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .site-footer h3{font-size:.95rem;color:#fff;margin-bottom:.7rem;letter-spacing:.04em}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+  .site-footer a:hover{color:#ffd591;text-decoration:underline}
+  .site-footer p{font-size:.9rem;color:#9fbcc2}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8fadb4;
+  }
+
+  /* toast + back to top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+    background:#0e3b42;color:#eaf7f9;padding:.68rem 1.2rem;border-radius:999px;font-size:.9rem;
+    box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(14,59,66,.35);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-deep)}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;gap:1.8rem}
+    .work-grid{grid-template-columns:repeat(2,1fr)}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .cta-band{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);display:none;padding:.6rem 1rem 1rem;
+    }
+    nav.main-nav.open{display:block}
+    nav.main-nav ul{flex-direction:column;gap:.2rem}
+    nav.main-nav a{padding:.6rem .8rem}
+    .hero h1{font-size:1.7rem}
+    .work-grid{grid-template-columns:1fr}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    section{padding:2.6rem 0}
+    .footer-grid{grid-template-columns:1fr}
+    .cta-band{padding:1.7rem}
+    .hero-metrics{gap:1.2rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <div class="logo">
+      <span class="mark" aria-hidden="true"></span>
+      <span>3d视频短片高清出屏
+        <span class="sub">澄界影工 · 立体视觉短片</span>
+      </span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#capability">出屏能力</a></li>
+        <li><a href="#works">成片示例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#specs">技术参数</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">3D Depth · 高清出屏</span>
+        <h1 id="hero-title">让画面从屏幕中<span class="hl">向前一步</span>：3d视频短片高清出屏</h1>
+        <p class="lead">澄界影工专注3d视频短片高清出屏创作，以立体视差分层、纵深调度与高规格渲染，让产品、场景与人物在高清屏上获得真实的出屏冲击。交付即可播放，兼容刘海屏、宽银幕与头显设备。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看出屏成片</a>
+          <a class="btn btn-ghost" href="#contact">聊聊你的短片</a>
+        </div>
+        <div class="hero-metrics">
+          <div><strong>9年</strong><span>立体短片制作经验</span></div>
+          <div><strong>260+</strong><span>已交付出屏成片</span></div>
+          <div><strong>4K/120fps</strong><span>高清渲染基准</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <span class="depth-chip">出屏深度实测 +1.8m 感知</span>
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=70" width="1200" height="900" loading="eager" alt="3d视频短片高清出屏项目中的芯片特写与纵深光轨，用于演示立体出屏效果">
+        <figcaption>样本片段《芯片之跃》：前景粒子穿屏而出，中景主体稳居安全区，背景形成两级景深过渡。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="capability" aria-labelledby="cap-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">出屏能力</span>
+        <h2 id="cap-title">3d视频短片高清出屏的六个关键动作</h2>
+        <p>出屏不是把画面放大，而是把纵深重新分配。我们在分镜阶段就确定前后景层次，再用渲染与校色把层次稳定地还原到每一块屏幕上。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">01</div>
+          <h3>纵深分层规划</h3>
+          <p>把镜头拆为前、中、后与飞出层，明确每一层可越过的屏幕边界比例，避免遮挡主体与视觉疲劳。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">02</div>
+          <h3>视差与相似度控制</h3>
+          <p>针对大幅面屏与移动端分别设定视差预算，出屏峰值控制在舒适区，长时间观看也不晕不累。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">03</div>
+          <h3>高清渲染与降噪</h3>
+          <p>4K分辨率起渲染，配合逐帧降噪与抗闪烁处理，让高清3D短片边缘干净，暗部层次不糊。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">04</div>
+          <h3>立体音画对位</h3>
+          <p>粒子飞出、物件穿屏与低频音效逐帧对齐，强化立体出屏效果的体感记忆点，让观众记住那一下。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">05</div>
+          <h3>多端播放适配</h3>
+          <p>输出裸眼3D、左右眼与红蓝格式，按直播屏、影院屏、手机与头显分别校验出屏观感。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">06</div>
+          <h3>安全与合规复核</h3>
+          <p>出屏深度、闪烁频率与亮度曲线均做记录复核，成片交付附带技术说明，便于平台过审。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">成片示例</span>
+        <h2 id="works-title">近期交付的3d视频短片高清出屏案例</h2>
+        <p>按行业筛选下方短片，查看每个案例的出屏设计思路与实测观感。点击爱心可为喜欢的作品点赞。</p>
+      </div>
+      <div class="filters" role="group" aria-label="案例分类筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="product" aria-pressed="false">产品演示</button>
+        <button class="chip" data-filter="culture" aria-pressed="false">文化展演</button>
+        <button class="chip" data-filter="space" aria-pressed="false">空间影像</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-cat="product">
+          <figure>
+            <span class="tag">产品演示</span>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=70" width="800" height="500" loading="lazy" alt="手表产品在3d视频短片高清出屏中的旋转展示，表盘浮出屏幕边界">
+          </figure>
+          <div class="work-body">
+            <h3>《表盘越界》腕表出屏短片</h3>
+            <p>表圈突破屏幕边缘，指针逐格浮出，用轻微视差强化金属质感。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="126"><span class="heart" aria-hidden="true">♥</span><span class="count">126</span></button>
+              <span>时长 00:28</span>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="culture">
+          <figure>
+            <span class="tag">文化展演</span>
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=70" width="800" height="500" loading="lazy" alt="古典建筑檐角在立体出屏短片中的纵深构图，檐下灯笼向前飞出">
+          </figure>
+          <div class="work-body">
+            <h3>《檐下流光》古建出屏展演</h3>
+            <p>檐角与灯笼形成前后呼应，观众站立区恰好落在飞出层安全范围。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="98"><span class="heart" aria-hidden="true">♥</span><span class="count">98</span></button>
+              <span>时长 01:12</span>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="space">
+          <figure>
+            <span class="tag">空间影像</span>
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=70" width="800" height="500" loading="lazy" alt="城市天际线建筑群在空间影像短片里的纵横层次，高楼线条穿屏而出">
+          </figure>
+          <div class="work-body">
+            <h3>《天际穿行》城市空间短片</h3>
+            <p>以建筑线条引导视线位移，楼群分三级出屏，保持长镜头稳定。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="211"><span class="heart" aria-hidden="true">♥</span><span class="count">211</span></button>
+              <span>时长 00:45</span>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="product">
+          <figure>
+            <span class="tag">产品演示</span>
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=70" width="800" height="500" loading="lazy" alt="头戴耳机在3d视频短片高清出屏画面中分离部件，耳罩向前浮出">
+          </figure>
+          <div class="work-body">
+            <h3>《声场拆解》耳机结构短片</h3>
+            <p>单元、振膜与外壳依次飞出，用高清特写交代结构细节与声学卖点。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="154"><span class="heart" aria-hidden="true">♥</span><span class="count">154</span></button>
+              <span>时长 00:36</span>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="culture">
+          <figure>
+            <span class="tag">文化展演</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" width="800" height="500" loading="lazy" alt="山脊与星轨构成的立体出屏画面，星光粒子在屏幕前方缓慢漂移">
+          </figure>
+          <div class="work-body">
+            <h3>《星轨山脊》沉浸演出开场</h3>
+            <p>低视差慢节奏出屏，适合暗场环境，与现场灯带和音效同步推进。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="77"><span class="heart" aria-hidden="true">♥</span><span class="count">77</span></button>
+              <span>时长 02:05</span>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="space">
+          <figure>
+            <span class="tag">空间影像</span>
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" width="800" height="500" loading="lazy" alt="展厅内观众观看立体出屏短片的场景，画面与展示墙面形成纵深">
+          </figure>
+          <div class="work-body">
+            <h3>《展厅之眼》品牌展厅循环片</h3>
+            <p>循环播出版本控制亮度波动，长时间展陈不刺眼，出屏节奏均匀。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="132"><span class="heart" aria-hidden="true">♥</span><span class="count">132</span></button>
+              <span>时长 01:30</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂时没有可展示的成片，换一个分类看看。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">制作流程</span>
+        <h2 id="process-title">从一句需求到可播放的高清3D短片</h2>
+        <p>整个流程围绕一个目标推进：让立体出屏效果在真实屏幕上成立，而不是只在预览里好看。</p>
+      </div>
+      <div class="grid-2">
+        <ol class="steps">
+          <li><strong>需求与场地确认</strong>确认播放载体尺寸、观看距离与人群动线，据此设定出屏深度上限。</li>
+          <li><strong>分镜与纵深草图</strong>用深度草图标注每层元素的位置与飞出幅度，先解决构图问题。</li>
+          <li><strong>三维搭建与动态测试</strong>完成模型、材质与镜头运动，输出低码率测试片核对观感。</li>
+          <li><strong>高清渲染与校色</strong>4K渲染、立体对位与色彩校正，控制左右眼亮度差在安全范围。</li>
+          <li><strong>多规格封装与试播</strong>按平台要求输出不同封装与码率，现场试播并调整出屏峰值。</li>
+        </ol>
+        <div class="card" style="align-self:start">
+          <h3>我们额外提供的能力</h3>
+          <p>除成片交付外，团队还会输出一份《出屏观感说明》，列出每段镜头的出屏方向、深度值与建议观看距离，方便活动执行与平台审核使用。</p>
+          <p style="margin-top:.8rem">如需二次剪辑，可同步保留分层工程与无字幕干净版，便于快速适配竖屏与横幅版本。</p>
+          <div class="hero-actions" style="margin-top:1.2rem">
+            <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+            <a class="btn btn-ghost" style="color:var(--brand-deep);background:rgba(31,111,122,.08);border-color:var(--line)" href="#contact">获取报价方案</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="specs" aria-labelledby="specs-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">技术参数</span>
+        <h2 id="specs-title">3d视频短片高清出屏的交付规格</h2>
+        <p>以下为常用配置，实际项目会依据屏幕尺寸与观看距离微调，确保出屏体验稳定。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">3d视频短片高清出屏交付规格表</caption>
+          <thead>
+            <tr><th scope="col">项目</th><th scope="col">标准配置</th><th scope="col">说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>分辨率</td><td>3840×2160 及以上</td><td>支持裁切为竖屏与异形屏方案</td></tr>
+            <tr><td>帧率</td><td>60fps / 120fps</td><td>高动态镜头建议120fps</td></tr>
+            <tr><td>色彩</td><td>Rec.709 / 广色域输出</td><td>交付保留调色工程</td></tr>
+            <tr><td>立体格式</td><td>裸眼3D、左右眼、红蓝</td><td>按播放端择一或多版同交</td></tr>
+            <tr><td>出屏深度</td><td>按场地实测设定</td><td>单镜出屏峰值不超过安全阈值</td></tr>
+            <tr><td>成片时长</td><td>15秒—3分钟</td><td>展陈循环片可做无缝衔接</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于高清出屏短片的常见疑问</h2>
+        <p>点击问题展开答案，涵盖预算、周期、设备与观看体验等高频咨询。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>3d视频短片高清出屏需要多长的制作周期？</summary>
+          <p>以30秒长度的产品短片为例，从确认分镜到交付成片通常需要10至15个工作日。含现场建模、飞屏特写或多人动画的项目会相应增加时间，我们会在排期表中逐项列明确认节点。</p>
+        </details>
+        <details>
+          <summary>普通显示器也能看出屏效果吗？</summary>
+          <p>可以。裸眼3D版本通过视差与遮挡关系制造纵深，在普通高清显示器上同样能感受到前景浮出；若效果要求更高，建议配合视差屏、影院屏或头显设备，我们会按目标设备预演并给出建议。</p>
+        </details>
+        <details>
+          <summary>出屏幅度越大越好吗？</summary>
+          <p>并非如此。过度出屏会造成画面断裂和观看眩晕，正规做法是把出屏峰值控制在观看距离允许的范围内，并通过节奏安排让冲击点集中在一到两处，观众记得住又不累眼。</p>
+        </details>
+        <details>
+          <summary>成片可以直接上展厅大屏播放吗？</summary>
+          <p>可以。我们交付时会按大屏分辨率、刷新率与播放器格式做封装测试，并提供现场试播清单；若现场环境光较强，也会同步给出一版亮度优化的展示版本。</p>
+        </details>
+        <details>
+          <summary>是否支持后期单段追加出屏镜头？</summary>
+          <p>支持。项目交付后保留分层工程，可在原片上补做出屏段落，画面风格、色调与立体参数沿用同一套设定，避免新旧段落观感不一致。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">把你的短片想法，做成能穿屏而出的画面</h2>
+          <p>告诉我们播放设备、观看距离与上线时间，我们会在一个工作日内回一份含出屏设计思路和排期的建议书。</p>
+        </div>
+        <button class="btn btn-primary" id="shareBtn" type="button">分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.6rem"><span class="mark" aria-hidden="true"></span><span>3d视频短片高清出屏</span></div>
+        <p>澄界影工是一家专注立体视觉短片的创作工作室，以3d视频短片高清出屏为核心方向，为品牌、展馆与演出提供可落地的出屏影像方案。</p>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul>
+          <li><a href="#capability">出屏能力</a></li>
+          <li><a href="#works">成片示例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#specs">技术参数</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#faq">高清出屏常见问题</a></li>
+          <li><a href="#works">立体出屏效果案例</a></li>
+          <li><a href="#contact">短片合作咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li><a href="mailto:hello@chengjie-studio.example">hello@chengjie-studio.example</a></li>
+          <li>电话：021-5550-0826</li>
+          <li>地址：上海市徐汇区影视创意园</li>
+          <li>服务区域：全国</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 澄界影工 · 3d视频短片高清出屏工作室</span>
+      <span>立体出屏效果 · 高清3D短片 · 多端播放交付</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航高亮
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  // 分类筛选
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      works.forEach(function(w){
+        var match = (f === 'all' || w.getAttribute('data-cat') === f);
+        w.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var count = btn.querySelector('.count');
+      var liked = btn.classList.toggle('liked');
+      count.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已为这条短片点赞' : '已取消点赞');
+    });
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制到剪贴板'); })
+      .catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('本页链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'3d视频短片高清出屏', text:'看看澄界影工的立体出屏短片案例', url:url})
+        .then(function(){ showToast('已打开分享面板'); })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('可复制本页链接，分享给同事查看出屏案例');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
